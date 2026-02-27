@@ -1,0 +1,201 @@
+County,Capital,Habitants,GDP,Average_Temperature
+Baden-Württemberg - District 1,Stuttgart Sub-1,991939,75067893511,11.8
+Baden-Württemberg - District 2,Stuttgart Sub-2,920560,72068134683,9.3
+Baden-Württemberg - District 3,Stuttgart Sub-3,891493,67938286693,11.9
+Baden-Württemberg - District 4,Stuttgart Sub-4,928174,75315497290,11.3
+Baden-Württemberg - District 5,Stuttgart Sub-5,872190,67719308867,10.4
+Baden-Württemberg - District 6,Stuttgart Sub-6,968164,59494750491,10.5
+Baden-Württemberg - District 7,Stuttgart Sub-7,910711,58446976889,10.8
+Baden-Württemberg - District 8,Stuttgart Sub-8,934162,59912426532,11.4
+Baden-Württemberg - District 9,Stuttgart Sub-9,992147,72530365974,9.9
+Baden-Württemberg - District 10,Stuttgart Sub-10,991195,60073394185,10.8
+Baden-Württemberg - District 11,Stuttgart Sub-11,993100,71672826255,9.2
+Baden-Württemberg - District 12,Stuttgart Sub-12,980855,64774180257,10.2
+Baden-Württemberg - District 13,Stuttgart Sub-13,1016231,57674808294,9.4
+Bavaria - District 1,Munich Sub-1,1048643,68059049582,9.7
+Bavaria - District 2,Munich Sub-2,1173519,67559171727,8.4
+Bavaria - District 3,Munich Sub-3,1156999,83559016035,8.5
+Bavaria - District 4,Munich Sub-4,1148947,67402684895,8.7
+Bavaria - District 5,Munich Sub-5,1142886,67428154677,10.6
+Bavaria - District 6,Munich Sub-6,1075126,67232073108,9.2
+Bavaria - District 7,Munich Sub-7,1169916,73882949780,8.4
+Bavaria - District 8,Munich Sub-8,1059329,75178273340,9.1
+Bavaria - District 9,Munich Sub-9,1041637,84520840534,8.3
+Bavaria - District 10,Munich Sub-10,1043612,84383737125,9.6
+Bavaria - District 11,Munich Sub-11,1156972,76399217110,9.9
+Bavaria - District 12,Munich Sub-12,1170972,78373822584,8.9
+Bavaria - District 13,Munich Sub-13,1114980,74105555267,8.7
+Berlin - District 1,Berlin Sub-1,310093,14542483356,9.5
+Berlin - District 2,Berlin Sub-2,353739,26822737202,10.7
+Berlin - District 3,Berlin Sub-3,266628,28766375850,11.0
+Berlin - District 4,Berlin Sub-4,398238,29450840122,11.1
+Berlin - District 5,Berlin Sub-5,373342,23098198118,8.9
+Berlin - District 6,Berlin Sub-6,347342,22835049774,11.7
+Berlin - District 7,Berlin Sub-7,368006,24416147904,10.9
+Berlin - District 8,Berlin Sub-8,325858,20824165420,9.1
+Berlin - District 9,Berlin Sub-9,331920,18935112670,10.0
+Berlin - District 10,Berlin Sub-10,402091,14569342872,10.7
+Berlin - District 11,Berlin Sub-11,318977,17308338160,10.2
+Berlin - District 12,Berlin Sub-12,395953,10040623534,8.8
+Berlin - District 13,Berlin Sub-13,331458,24472195392,11.0
+Brandenburg - District 1,Potsdam Sub-1,207392,5701205037,11.2
+Brandenburg - District 2,Potsdam Sub-2,259673,5231386390,8.6
+Brandenburg - District 3,Potsdam Sub-3,283243,11468548736,11.0
+Brandenburg - District 4,Potsdam Sub-4,301227,23607105282,11.2
+Brandenburg - District 5,Potsdam Sub-5,288279,16271705291,10.3
+Brandenburg - District 6,Potsdam Sub-6,267480,17884080283,8.5
+Brandenburg - District 7,Potsdam Sub-7,250608,24811724622,10.1
+Brandenburg - District 8,Potsdam Sub-8,226118,23104119915,11.2
+Brandenburg - District 9,Potsdam Sub-9,164790,19164219570,9.9
+Brandenburg - District 10,Potsdam Sub-10,178783,21276976512,10.1
+Brandenburg - District 11,Potsdam Sub-11,292527,16907647230,10.4
+Brandenburg - District 12,Potsdam Sub-12,210282,9947472613,10.6
+Brandenburg - District 13,Potsdam Sub-13,168965,5105387145,10.9
+Bremen - District 1,Bremen Sub-1,94434,698355135,9.4
+Bremen - District 2,Bremen Sub-2,84476,13067887600,8.8
+Bremen - District 3,Bremen Sub-3,79847,17559408798,11.3
+Bremen - District 4,Bremen Sub-4,132591,4936565342,9.1
+Bremen - District 5,Bremen Sub-5,118706,1307347914,9.8
+Bremen - District 6,Bremen Sub-6,41626,9346838637,11.0
+Bremen - District 7,Bremen Sub-7,45727,1452212722,9.8
+Bremen - District 8,Bremen Sub-8,131127,5818776580,10.2
+Bremen - District 9,Bremen Sub-9,82430,-1061703675,10.2
+Bremen - District 10,Bremen Sub-10,95693,12752429345,11.5
+Bremen - District 11,Bremen Sub-11,19078,17256990446,8.6
+Bremen - District 12,Bremen Sub-12,76391,14594291514,8.9
+Bremen - District 13,Bremen Sub-13,151645,952638189,9.7
+Hamburg - District 1,Hamburg Sub-1,167707,16367917274,10.7
+Hamburg - District 2,Hamburg Sub-2,250735,15786751699,10.8
+Hamburg - District 3,Hamburg Sub-3,250183,20556562730,10.3
+Hamburg - District 4,Hamburg Sub-4,157628,18355404079,11.4
+Hamburg - District 5,Hamburg Sub-5,152717,5779286460,11.6
+Hamburg - District 6,Hamburg Sub-6,229917,12806191285,10.5
+Hamburg - District 7,Hamburg Sub-7,118520,17439735159,9.0
+Hamburg - District 8,Hamburg Sub-8,144744,14686590488,11.7
+Hamburg - District 9,Hamburg Sub-9,229867,11067382021,9.5
+Hamburg - District 10,Hamburg Sub-10,154504,21958757664,9.8
+Hamburg - District 11,Hamburg Sub-11,208755,17986885056,10.5
+Hamburg - District 12,Hamburg Sub-12,226271,7595054276,9.5
+Hamburg - District 13,Hamburg Sub-13,111562,22449353984,9.2
+Hesse - District 1,Wiesbaden Sub-1,485287,41357583711,9.7
+Hesse - District 2,Wiesbaden Sub-2,557986,46135978905,10.8
+Hesse - District 3,Wiesbaden Sub-3,478136,27172148582,9.4
+Hesse - District 4,Wiesbaden Sub-4,519919,26764750392,9.7
+Hesse - District 5,Wiesbaden Sub-5,552137,45243990087,10.2
+Hesse - District 6,Wiesbaden Sub-6,526291,36139298243,10.9
+Hesse - District 7,Wiesbaden Sub-7,607198,41901872806,9.7
+Hesse - District 8,Wiesbaden Sub-8,503575,43690282134,11.0
+Hesse - District 9,Wiesbaden Sub-9,563451,27265072724,10.2
+Hesse - District 10,Wiesbaden Sub-10,552736,37852649053,9.7
+Hesse - District 11,Wiesbaden Sub-11,543880,34987058951,10.9
+Hesse - District 12,Wiesbaden Sub-12,509907,37947117544,9.2
+Hesse - District 13,Wiesbaden Sub-13,489985,28051725735,10.1
+Lower Saxony - District 1,Hanover Sub-1,677665,34470436736,10.5
+Lower Saxony - District 2,Hanover Sub-2,718595,33143951098,8.8
+Lower Saxony - District 3,Hanover Sub-3,752645,47170279949,10.4
+Lower Saxony - District 4,Hanover Sub-4,636898,42533489615,8.8
+Lower Saxony - District 5,Hanover Sub-5,673522,43915781644,10.0
+Lower Saxony - District 6,Hanover Sub-6,737132,35979242515,9.7
+Lower Saxony - District 7,Hanover Sub-7,750142,31751239438,10.3
+Lower Saxony - District 8,Hanover Sub-8,731839,45933810493,8.4
+Lower Saxony - District 9,Hanover Sub-9,716652,33749855165,8.4
+Lower Saxony - District 10,Hanover Sub-10,764639,39046969878,8.2
+Lower Saxony - District 11,Hanover Sub-11,740914,44493091930,10.0
+Lower Saxony - District 12,Hanover Sub-12,734400,38515684865,10.1
+Lower Saxony - District 13,Hanover Sub-13,719605,49879657913,9.9
+Mecklenburg - District 1,Schwerin Sub-1,178774,17378895287,8.1
+Mecklenburg - District 2,Schwerin Sub-2,156570,5186186376,8.9
+Mecklenburg - District 3,Schwerin Sub-3,125228,16212940218,9.0
+Mecklenburg - District 4,Schwerin Sub-4,173900,6980798094,10.5
+Mecklenburg - District 5,Schwerin Sub-5,142913,7954575491,8.0
+Mecklenburg - District 6,Schwerin Sub-6,206629,13978378445,9.4
+Mecklenburg - District 7,Schwerin Sub-7,231051,15274325578,8.6
+Mecklenburg - District 8,Schwerin Sub-8,155144,10390270984,10.1
+Mecklenburg - District 9,Schwerin Sub-9,222452,12581883064,10.1
+Mecklenburg - District 10,Schwerin Sub-10,196438,11821618886,9.6
+Mecklenburg - District 11,Schwerin Sub-11,179711,4569898520,8.7
+Mecklenburg - District 12,Schwerin Sub-12,84927,15343363768,7.9
+North Rhine-Westphalia - District 1,Düsseldorf Sub-1,1469150,91697568919,9.9
+North Rhine-Westphalia - District 2,Düsseldorf Sub-2,1502283,89283763788,11.1
+North Rhine-Westphalia - District 3,Düsseldorf Sub-3,1458581,99321311387,9.5
+North Rhine-Westphalia - District 4,Düsseldorf Sub-4,1594034,106487444134,10.0
+North Rhine-Westphalia - District 5,Düsseldorf Sub-5,1596281,95436037577,9.5
+North Rhine-Westphalia - District 6,Düsseldorf Sub-6,1574857,91552726946,9.6
+North Rhine-Westphalia - District 7,Düsseldorf Sub-7,1585340,102822732552,8.9
+North Rhine-Westphalia - District 8,Düsseldorf Sub-8,1490257,104057402826,9.9
+North Rhine-Westphalia - District 9,Düsseldorf Sub-9,1562944,101938929303,9.1
+North Rhine-Westphalia - District 10,Düsseldorf Sub-10,1531987,90919281830,9.2
+North Rhine-Westphalia - District 11,Düsseldorf Sub-11,1593613,102074076971,10.8
+North Rhine-Westphalia - District 12,Düsseldorf Sub-12,1547930,99063170863,10.8
+Rhineland-Palatinate - District 1,Mainz Sub-1,303259,21979992402,9.5
+Rhineland-Palatinate - District 2,Mainz Sub-2,393992,22227137461,9.7
+Rhineland-Palatinate - District 3,Mainz Sub-3,313145,19423571958,10.6
+Rhineland-Palatinate - District 4,Mainz Sub-4,400212,33762877356,12.1
+Rhineland-Palatinate - District 5,Mainz Sub-5,323304,29573350150,9.6
+Rhineland-Palatinate - District 6,Mainz Sub-6,328117,25134957681,11.5
+Rhineland-Palatinate - District 7,Mainz Sub-7,416536,23785298179,12.1
+Rhineland-Palatinate - District 8,Mainz Sub-8,387533,22613597226,12.0
+Rhineland-Palatinate - District 9,Mainz Sub-9,323329,19794514030,10.5
+Rhineland-Palatinate - District 10,Mainz Sub-10,409396,19730019873,12.3
+Rhineland-Palatinate - District 11,Mainz Sub-11,362271,18595459657,11.2
+Rhineland-Palatinate - District 12,Mainz Sub-12,296432,27278326659,11.5
+Saarland - District 1,Saarbrücken Sub-1,89299,17623753067,11.4
+Saarland - District 2,Saarbrücken Sub-2,158260,11297961876,10.0
+Saarland - District 3,Saarbrücken Sub-3,69551,141593733,9.9
+Saarland - District 4,Saarbrücken Sub-4,135959,10409238968,10.7
+Saarland - District 5,Saarbrücken Sub-5,179368,1257202286,11.5
+Saarland - District 6,Saarbrücken Sub-6,149192,9276661110,10.5
+Saarland - District 7,Saarbrücken Sub-7,126517,13231756641,10.4
+Saarland - District 8,Saarbrücken Sub-8,72450,3016386367,11.8
+Saarland - District 9,Saarbrücken Sub-9,122349,3629769696,12.0
+Saarland - District 10,Saarbrücken Sub-10,97385,656279420,11.0
+Saarland - District 11,Saarbrücken Sub-11,153115,3796735922,11.3
+Saarland - District 12,Saarbrücken Sub-12,154354,9410312082,11.9
+Saxony - District 1,Dresden Sub-1,324481,26239705064,10.8
+Saxony - District 2,Dresden Sub-2,360928,16221038543,9.6
+Saxony - District 3,Dresden Sub-3,300344,17170163118,7.9
+Saxony - District 4,Dresden Sub-4,307938,32260222723,9.6
+Saxony - District 5,Dresden Sub-5,328059,22485033927,9.8
+Saxony - District 6,Dresden Sub-6,430209,31466606087,8.1
+Saxony - District 7,Dresden Sub-7,294671,27889471327,8.2
+Saxony - District 8,Dresden Sub-8,427473,28582667590,10.0
+Saxony - District 9,Dresden Sub-9,341885,15347532081,8.1
+Saxony - District 10,Dresden Sub-10,404676,14070978769,10.6
+Saxony - District 11,Dresden Sub-11,361855,25244257027,10.7
+Saxony - District 12,Dresden Sub-12,344516,12860419929,8.9
+Saxony-Anhalt - District 1,Magdeburg Sub-1,137887,5616899025,10.0
+Saxony-Anhalt - District 2,Magdeburg Sub-2,264079,16350446022,9.4
+Saxony-Anhalt - District 3,Magdeburg Sub-3,196455,18642168439,10.6
+Saxony-Anhalt - District 4,Magdeburg Sub-4,182682,19977915264,10.0
+Saxony-Anhalt - District 5,Magdeburg Sub-5,154306,16582356147,10.6
+Saxony-Anhalt - District 6,Magdeburg Sub-6,134920,17341897856,9.1
+Saxony-Anhalt - District 7,Magdeburg Sub-7,153422,20695904845,8.9
+Saxony-Anhalt - District 8,Magdeburg Sub-8,243894,22766394788,9.5
+Saxony-Anhalt - District 9,Magdeburg Sub-9,165877,7674643197,11.0
+Saxony-Anhalt - District 10,Magdeburg Sub-10,191223,13599768194,10.1
+Saxony-Anhalt - District 11,Magdeburg Sub-11,191599,10205430783,8.8
+Saxony-Anhalt - District 12,Magdeburg Sub-12,192894,17443489917,9.2
+Schleswig-Holstein - District 1,Kiel Sub-1,318824,11587399693,9.9
+Schleswig-Holstein - District 2,Kiel Sub-2,264782,19290779588,8.6
+Schleswig-Holstein - District 3,Kiel Sub-3,282475,23611486488,10.8
+Schleswig-Holstein - District 4,Kiel Sub-4,232781,8790192589,10.7
+Schleswig-Holstein - District 5,Kiel Sub-5,193533,14505954158,10.8
+Schleswig-Holstein - District 6,Kiel Sub-6,260319,26617427577,9.5
+Schleswig-Holstein - District 7,Kiel Sub-7,251400,16037117505,8.6
+Schleswig-Holstein - District 8,Kiel Sub-8,239249,16882456030,10.8
+Schleswig-Holstein - District 9,Kiel Sub-9,193077,9493346365,10.0
+Schleswig-Holstein - District 10,Kiel Sub-10,299168,12945922352,8.9
+Schleswig-Holstein - District 11,Kiel Sub-11,285745,13649681915,9.0
+Schleswig-Holstein - District 12,Kiel Sub-12,279036,20341687700,10.2
+Thuringia - District 1,Erfurt Sub-1,131600,7987146294,8.7
+Thuringia - District 2,Erfurt Sub-2,156900,9754373183,8.4
+Thuringia - District 3,Erfurt Sub-3,256167,16294335946,8.1
+Thuringia - District 4,Erfurt Sub-4,147499,7391788264,10.1
+Thuringia - District 5,Erfurt Sub-5,139217,8840875072,10.1
+Thuringia - District 6,Erfurt Sub-6,235198,14401238437,10.8
+Thuringia - District 7,Erfurt Sub-7,167527,4203881818,8.5
+Thuringia - District 8,Erfurt Sub-8,166446,18451509619,10.7
+Thuringia - District 9,Erfurt Sub-9,146293,17679605689,9.4
+Thuringia - District 10,Erfurt Sub-10,148461,8954561638,8.1
+Thuringia - District 11,Erfurt Sub-11,166073,5370468807,8.4
+Thuringia - District 12,Erfurt Sub-12,150307,21964075818,8.5
